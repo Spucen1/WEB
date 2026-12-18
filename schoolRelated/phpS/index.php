@@ -1,10 +1,10 @@
 <?php
 
 function hihihiha(){
-    echo "Hihihiha";
+    echo "Hihihiha<br>";
 }
 
-hihihiha()
+hihihiha();
 
 /*
 TEMPLATE
@@ -13,7 +13,17 @@ fucntion nazovFunkcie() {
 }
 
 nazovFunkcie()
+
+function nazovFunkcie(parametreFunkcie) {
+    teloFunkcie
+}
 */
 
+//PRIKLAD
+function vypocet($a, $b) {
+    echo ($a + $b) . "<br>";
+}
+
+vypocet(10, 1);
 
 ?>
