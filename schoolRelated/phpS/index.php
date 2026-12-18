@@ -26,4 +26,18 @@ function vypocet($a, $b) {
 
 vypocet(10, 1);
 
+$arr = [];
+
+for ($i = 0; $i < 10000; $i++) {
+    $arr[] = $i;
+}
+
+foreach ($arr as $n) {
+    echo ($n % 100 == 0) ? $n . "<br>" : $n;
+}
+
+echo "niggers";
+
+$idk = ["bvisjagvuiwhc", "cbaiufbo", "bifab", "baui gfa"];
+
 ?>
